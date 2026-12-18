@@ -138,7 +138,7 @@ class Manage
             ++$i;
         }
 
-        $head = My::jsLoad('settings.js');
+        $head = My::jsLoad('settings.js') . App::backend()->page()->jsConfirmClose('a11y_params');
 
         App::backend()->page()->openModule(My::name(), $head);
 
