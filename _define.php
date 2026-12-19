@@ -18,9 +18,9 @@ if (isset($this) && is_object($this) && method_exists($this, 'registerModule') &
         'a11yConfig',
         'Implements Access42 accessibility configuration tool',
         'Franck Paul, Biou and contributors',
-        '8.1',
+        '8.2',
         [
-            'date'        => '2026-11-07T16:38:08+0100',
+            'date'        => '2026-12-19T10:43:03+0100',
             'requires'    => [['core', '2.39']],
             'permissions' => 'My',
             'type'        => 'plugin',
